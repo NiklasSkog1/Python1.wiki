@@ -13,3 +13,5 @@ Kotona ja testausverkossa ohjelmia voi asentaa suoraan. GitHub Desktop ladataan 
 
 ## Visual Studio Code
 Ohjelmistoeditorina käytetään Visual Studio Code -ohjelmaa. Rasekossa se asennetaan Software Centerin kautta. Kotona asennuksen voi suorittaa lataamalla asennusohjelman osoitteesta: [Visual Studio Code](https://code.visualstudio.com/)
+
+Tarkemman ohjeen Visual Studio Coden asennuksesta löydät [VSCode-Python reposirotiosta](https://github.com/Raision-seudun-koulutuskuntayhtyma)
