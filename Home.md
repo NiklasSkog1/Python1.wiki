@@ -10,3 +10,6 @@ Rasekossa talon tietokoneisiin ei saa suoraan asentaa ohjelmia. Kaikki lisättä
 
 ## Asennus omaan kotikoneeseen
 Kotona ja testausverkossa ohjelmia voi asentaa suoraan. GitHub Desktop ladataan osoitteesta: [GitHub Desktop](https://github.com/apps/desktop)
+
+## Visual Studio Code
+Ohjelmistoeditorina käytetään Visual Studio Code -ohjelmaa. Rasekossa se asennetaan Software Centerin kautta. Kotona asennuksen voi suorittaa lataamalla asennusohjelman osoitteesta: [Visual Studio Code](https://code.visualstudio.com/)
