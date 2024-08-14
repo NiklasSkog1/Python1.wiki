@@ -2,6 +2,6 @@
 
 |Suomi|Englanti|
 |---|---|
-| ( Kaarisulku|Bracket|
-| [ Hakasulku|Square bracket|
-| { Aaltosulku|Curly bracket|
+| (      Kaarisulku|Bracket|
+| [      Hakasulku|Square bracket|
+| {      Aaltosulku|Curly bracket|
